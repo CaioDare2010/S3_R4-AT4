@@ -1,0 +1,27 @@
+[
+    {
+        "id": 6778,
+        "nome": "Ronaldo Pereira",
+        "email": "Ronaldo.P@gmail.com"
+    },
+    {
+         "id": 3456,
+        "nome": "Gabriel Marques Santos",
+        "email": "GabrielMS1987@gmail.com"
+    },
+    {
+         "id": 9375,
+        "nome": "Davi Brigs da Silva",
+        "email": "BrigsDDS@gmail.com"
+    },
+    {
+         "id": 3257,
+        "nome": "Maria Flavini",
+        "email": "Maria2000@gmail.com"
+    },
+    {
+         "id": 1936,
+        "nome": "Eduardo Augusto de Oliveira",
+        "email": "Dudu12345@gmail.com"
+    }
+]
